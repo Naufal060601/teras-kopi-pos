@@ -1,0 +1,4 @@
+node_modules/
+dist/
+csharp-oop/bin/
+csharp-oop/obj/
